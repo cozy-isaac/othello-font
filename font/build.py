@@ -11,7 +11,7 @@ from othello import *
 import otlib
 DEJAVU = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "third_party", "dejavu", "")
 OUT, SLOTS = sys.argv[1], int(sys.argv[2])                          # and DEPTH in the environment, read by othello.py
-MSG = {"TI": "your turn", "TSTART": "type a move", "TL": "can't go there", "TYOU": "you win!", "TFONT": "the font wins", "TDRAW": "a draw",
+MSG = {"TI": "your turn", "TSTART": "type a move", "TL": "flips nothing", "TYOU": "you win!", "TFONT": "the font wins", "TDRAW": "a draw",
        "TBAD": "letter first", "TOUT": "no turns left"} | {"TCOL%d" % c: "abcdefgh"[c] + "\u2026" for c in range(8)}
 STAT = {m: alloc("STAT", m) for m in MSG}
 BOARD = alloc("BOARD")

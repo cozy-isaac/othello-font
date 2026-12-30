@@ -13,8 +13,8 @@
 <meta property="og:image:alt" content="An Othello board drawn by the font, full of black and white discs, with the words: the font wins">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-@font-face{font-family:Othello;src:url(Othello.woff2?v=0955b725) format("woff2")}
-@font-face{font-family:OthelloStrong;src:url(OthelloStrong.woff2?v=da0bcbae) format("woff2")}
+@font-face{font-family:Othello;src:url(Othello.woff2?v=7e8963bf) format("woff2")}
+@font-face{font-family:OthelloStrong;src:url(OthelloStrong.woff2?v=8d0e06ad) format("woff2")}
 @font-face{font-family:Rubik;font-weight:400 600;font-display:swap;src:url(Rubik.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#f8cb52,#2a2106);--ink:light-dark(#231a02,#fff1cc);--band:light-dark(#fff,#191404);--card:light-dark(#fff4d3,#40340f)}
 *{box-sizing:border-box;min-width:0}
@@ -64,7 +64,7 @@ form:has(textarea:placeholder-shown) .under{visibility:hidden}
 <section class="band"><div class="play">
 <div><hgroup><p class="file">Othello.ttf</p><h1>This font plays Othello</h1></hgroup>
 <p>You’re black and go first. Type a square, like d3, and the font answers in white.</p>
-<p>Trap white discs in a line between two of your own and they turn black. The pale dots show where you can play. If you can’t go, the font plays again. The most discs at the end wins.</p>
+<p>Trap white discs in a line between two of your own and they turn black. Every move has to flip at least one disc. The pale dots show where you can play. If you can’t go, the font plays again. The most discs at the end wins.</p>
 <p>There’s no JavaScript here: the board is a text box, and all it holds is what you type.</p>
 <p class="cap">Tested in Chrome and Firefox. It may not work in Safari.</p></div>
 <div class="games"><fieldset class="level" aria-label="Version">
