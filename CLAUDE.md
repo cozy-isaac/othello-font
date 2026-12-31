@@ -9,6 +9,7 @@ Two fonts that play through OpenType GSUB rules, plus the demo page in `docs/`. 
 - `docs/`: static site. The two `.woff2` game fonts there are build outputs that are committed on purpose. `preview.png` (1200×630) is the link preview and README picture: the game `c4d3f3g5g2c2b2a6h2g7e2b6e7c7d7a4f1h4h7g8h5b4b1e1e8b8b7d8g1a3` drawn with the quick font. Its address in the page's `og:image` tag must be a full URL.
 
 ## Rules for changes
+- "How this works" on the page gives exact figures (steps, rules, symbols, file size). Check them again after changing the rules.
 - Keep the demo page free of JavaScript.
 - If the search or scoring changes, change `engine.h` and `othello.py` together and run `make test`. There is no acceptable mismatch rate.
 - Each version has its own text box and its own game. Do not switch one box between the fonts: the other engine would replay the moves with different answers.
